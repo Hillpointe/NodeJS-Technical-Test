@@ -23,60 +23,20 @@ Your API must:
      * Manage a team of Pokémon
      * Assign Gym badges
    * Gym's. Which can contain NPC's with certain Pokémon.
-5. The Trainer interactions should be done via Authenticated routes.
+4. The Trainer interactions should be done via Authenticated routes.
    * No need for anything complex but a simple Username, password authentication. Returning a token or JWT.
    * Some of the routes should be locked down correctly behind authentication checks, for example:
      * A trainer should be able to see their team information only.
-7. Expose **at least 3 custom API endpoints** that do **more than proxy** the PokeAPI. Example ideas:
-   * Aggregate and return detailed Pokémon stats.
-   * Compare two Pokémon and return a "battle winner" prediction.
-   * Calculate type effectiveness and return strong/weak matchups.
-   * Cache certain PokeAPI responses using an in-memory or disk-based store.
-8. Include **input validation** and **error handling**.
-9. Be well-structured and easy to read and extend.
-10. Include **basic unit tests** for key services or logic.
-11. Include a **README.md** (this file) with instructions.
-
----
-
-## 📦 Example Endpoints (Ideas)
-
-Feel free to get creative! Here are a few ideas:
-
-### `GET /pokemon/:name/summary`
-
-Returns a high-level summary of a Pokémon, including:
-
-* Base stats
-* Type effectiveness
-* Evolutions (if any)
-* Weakest and strongest matchups (derived)
-
-### `POST /battle`
-
-Accepts two Pokémon names and returns the likely winner based on base stats, types, and abilities.
-
-```json
-POST /battle
-{
-  "pokemonA": "charizard",
-  "pokemonB": "blastoise"
-}
-```
-
-### `GET /types/:type/strengths`
-
-Returns a list of types that the provided type is strong or weak against.
+5. Include **input validation** and **error handling**.
+6. Be well-structured and easy to read and extend.
+7. Include **basic unit tests** for key services or logic.
+8. Include a **README.md** (this file) with instructions.
 
 ---
 
 ## 🧪 Testing
 
 You should include a few basic tests using any test framework (`jest` preferred).
-
-```bash
-npm run test
-```
 
 ---
 

@@ -18,7 +18,7 @@ Your API must:
 
 1. Be built with **Node.js**, **Express**, and **TypeScript**.
 2. Interact with the [PokeAPI](https://pokeapi.co/) using `axios` or another HTTP client.
-3. Interact with a local database (In memory or instance) which hold extra information relating to data within the PokeAPI. Example:
+3. Interact with a local database (In memory or instance) which holds your custom models, which can be linked wtih PokeAPI data. Example:
    * Trainer/ NPC information
      * Manage a team of Pokémon
      * Assign Gym badges
